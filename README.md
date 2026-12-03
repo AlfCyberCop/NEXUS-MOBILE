@@ -2,7 +2,7 @@
 
 Investigação, análise forense e resposta a incidentes em dispositivos móveis.
 
-> **Estado do repositório:** privado.
+> **Estado do repositório:** público, com documentação sanitizada. APKs, bugreports e artefactos brutos ficam preservados apenas localmente.
 > **Princípio:** preservar evidência antes de remover; documentar durante a investigação; publicar apenas conteúdo sanitizado.
 
 ## Casos
